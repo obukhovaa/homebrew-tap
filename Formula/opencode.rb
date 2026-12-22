@@ -5,20 +5,20 @@
 class Opencode < Formula
   desc ""
   homepage ""
-  version "0.38.0"
+  version "0.38.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.0/opencode-mac-x86_64.tar.gz"
-      sha256 "527d653c93fe8999542294d1953c8787b3c91133baf5ccf4fefcbc94362fd8c8"
+      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.1/opencode-mac-x86_64.tar.gz"
+      sha256 "b21bae344bbeda36d81cf83d6e5cd11146fa1429d12a0778fa42303eee33d1f3"
 
       def install
         bin.install "opencode"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.0/opencode-mac-arm64.tar.gz"
-      sha256 "a135157fb0e7d07550e16018a9e43e080ba9894f323c57f1167d91a3d2788dbe"
+      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.1/opencode-mac-arm64.tar.gz"
+      sha256 "c8580d6407eb502415a995d828b19b76026217592dcaac0923207d3f40bbd85b"
 
       def install
         bin.install "opencode"
@@ -28,15 +28,15 @@ class Opencode < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.0/opencode-linux-x86_64.tar.gz"
-      sha256 "e5eac34739c1b613083084f4505dbead59fa1f796508eedea5bdfdcd45358e49"
+      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.1/opencode-linux-x86_64.tar.gz"
+      sha256 "99ca20904daba9845e0d66100ff075a90c90c86cdc5dc2500141ca9851e88639"
       def install
         bin.install "opencode"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.0/opencode-linux-arm64.tar.gz"
-      sha256 "00eb292ae42c37ba3ee29e31c44da19202b0b7188e7e872c4a13e5c23deba04d"
+      url "https://github.com/obukhovaa/opencode/releases/download/v0.38.1/opencode-linux-arm64.tar.gz"
+      sha256 "c45744a2d81126ad20e7da8b761e2f8bf3b413d99c467543fc2a146842d91759"
       def install
         bin.install "opencode"
       end
